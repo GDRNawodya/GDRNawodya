@@ -1,5 +1,5 @@
 # G.D. Rishma Nawodya
-**Information Security Researcher | Full-Stack Software Engineer | UI/UX Designer | Entrepreneur**
+**Information Security Researcher | Full-Stack Software Engineer | UI/UX Designer**
 
 <p align="left">
   <a href="https://www.linkedin.com/in/rishma-nawodya" target="_blank">
@@ -24,7 +24,7 @@ Undergraduate reading for a **BICT (Hons)** at the **University of Vavuniya, Sri
 
 - **Information Security:** Active Capture The Flag (CTF) competitor with a primary focus on web application security, vulnerability assessment, and network defense.
 - **Software & UI/UX Engineering:** Developing end-to-end web applications and intuitive digital interfaces for commercial and freelance clients.
-- **Entrepreneurship:** Aspiring tech entrepreneur exploring digital solutions, software products, and online business ventures.
+- **Venture Building:** Founder of **Softlinx**, an independent software engineering and digital solutions initiative.
 
 ---
 
